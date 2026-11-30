@@ -1,6 +1,21 @@
 {
   "reports": [
     {
+      "date": "2026-11-30",
+      "agent": "value",
+      "path": "data/reports/2026-11-30_value.json"
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "growth",
+      "path": "data/reports/2026-11-30_growth.json"
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "quality",
+      "path": "data/reports/2026-11-30_quality.json"
+    },
+    {
       "date": "2026-11-26",
       "agent": "value",
       "path": "data/reports/2026-11-26_value.json"
@@ -601,5 +616,5 @@
       "path": "data/reports/2026-07-06_quality.json"
     }
   ],
-  "updated": "2026-11-26T16:18:11.646729"
+  "updated": "2026-11-30T19:06:17.493124"
 }

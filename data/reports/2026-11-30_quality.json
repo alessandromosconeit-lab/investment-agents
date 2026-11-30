@@ -1,0 +1,40 @@
+{
+  "agent": "quality",
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T19:06:17.492129",
+  "stats": {
+    "total_candidates": 0,
+    "total_etf": 3
+  },
+  "top_stocks": [],
+  "top_etf": [
+    {
+      "ticker": "VWCE.DE",
+      "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
+      "category": "N/A",
+      "total_assets": 88843730944.0,
+      "expense_ratio": null,
+      "return_1y": 0.1631323131551802,
+      "score": 1.2
+    },
+    {
+      "ticker": "VEUR.AS",
+      "name": "Vanguard FTSE Developed Europe UCITS ETF",
+      "category": "N/A",
+      "total_assets": 8076131840.0,
+      "expense_ratio": null,
+      "return_1y": 0.1524602102291768,
+      "score": 1.2
+    },
+    {
+      "ticker": "IEMA.AS",
+      "name": "iShares MSCI EM UCITS ETF USD (Acc)",
+      "category": "N/A",
+      "total_assets": 9952594944.0,
+      "expense_ratio": null,
+      "return_1y": 0.20272723111239346,
+      "score": 1.2
+    }
+  ],
+  "report_text": "═══════════════════════════════════════════════════\n🟡 QUALITY AGENT | 30 November 2026\n═══════════════════════════════════════════════════\n\n📊 EXECUTIVE SUMMARY\n\nLa settimana attuale presenta uno scenario particolare: nessuna azione ha superato i filtri quantitativi fondamentali per la selezione quality/GARP, mentre il mercato ETF offre diverse opportunità diversificate. Questo pattern suggerisce che le valutazioni individuali siano compresse o che i criteri di qualità stringenti (ROE elevato, bilanci conservativi, margini sostenibili) trovino difficoltà nelle condizioni macro attuali. L'analisi si concentra quindi su veicoli diversificati che offrono esposizione a portafogli bilanciati, con particolare attenzione agli emergenti che mostrano performance superiori (+20% YoY) e alle small cap globali che hanno beneficiato del momentum recente.\n\nCandidati analizzati: 0 azioni + 10 ETF → Proposte finali: 3 ETF\n\n───────────────────────────────────────────────────\n📈 TOP PICKS — AZIONI (max 5)\n───────────────────────────────────────────────────\n\nNessuna azione ha soddisfatto i criteri quantitativi di screening questa settimana.\n\n**Contesto**: L'assenza di candidati azionari quality/GARP riflette probabilmente un mercato in cui:\n- Le valutazioni di titoli di qualità elevata sono già tese (P/E e P/B sopra soglia)\n- La volatilità macro ha impattato margini e ROE nel breve termine\n- I criteri conservativi sul debito escludono società in fase di espansione aggressiva\n\nQuesto non rappresenta una carenza di opportunità assoluta, ma un invito alla pazienza selettiva — caratteristica distintiva dell'approccio quality investing.\n\n───────────────────────────────────────────────────\n🧩 TOP PICKS — ETF (max 3)\n───────────────────────────────────────────────────\n\n1. **VWCE.DE** — Vanguard FTSE All-World UCITS ETF USD Accumulation\n   Categoria: Azionario Globale | Exchange: Xetra (Germania)\n   AUM: €88.8 miliardi | TER: N/A | Rendimento 1Y: +16.3%\n   \n   Analisi: Soluzione core ideale per chi cerca esposizione quality attraverso diversificazione estrema. Con quasi 90 miliardi di AUM, offre accesso a ~3.700 titoli tra mercati sviluppati ed emergenti, bilanciando automaticamente il portafoglio verso le società con maggiore capitalizzazione e liquidità — spesso sinonimo di qualità strutturale. La politica ad accumulo è fiscalmente efficiente per orizzonti pluriennali. Performance in linea con mercati globali, senza sorprese ma con costi contenuti tipici Vanguard.\n   \n   ⚠️ Rischi: Elevata esposizione USA (~60% tipicamente), vulnerabile a correzioni del mercato americano e a dinamiche valutarie EUR/USD.\n\n2. **IEMA.AS** — iShares MSCI EM UCITS ETF USD (Acc)\n   Categoria: Azionario Emergenti | Exchange: Amsterdam\n   AUM: €9.95 miliardi | TER: N/A | Rendimento 1Y: +20.3%\n   \n   Analisi: La migliore performance tra i candidati (+20.3%) evidenzia il recupero strutturale degli emergenti. L'esposizione concentrata su Cina, India e Taiwan offre leva su economie con crescita PIL superiore al mondo sviluppato. Per l'investitore quality, rappresenta un complemento tattico: i multipli più bassi (P/E tipicamente 12-14x vs 20x+ sviluppati) offrono il \"ragionevole\" del GARP, mentre la crescita dei consumi interni fornisce il \"growth\". AUM solido garantisce liquidità.\n   \n   ⚠️ Rischi: Volatilità politica (Cina), rischio regolamentazione governativa, esposizione valutaria significativa.\n\n3. **IUSN.DE** — iShares MSCI World Small Cap UCITS ETF USD (Acc)\n   Categoria: Small Cap Globali | Exchange: Xetra (Germania)\n   AUM: €8.96 miliardi | TER: N/A | Rendimento 1Y: +19.4%\n   \n   Analisi: Le small cap globali (+19.4%) sovraperformano le large cap, pattern tipico di fasi di rotazione verso value e quality neglect. Questo ETF cattura società in fase di crescita ma già consolidate (superato lo stadio micro cap ad alto rischio). Storicamente, le small cap quality — quelle che entrano in questo indice — mostrano ROE superiori grazie a nicchie competitive e flessibilità operativa. Diversificazione su ~3.500 titoli riduce il rischio idiosincratico.\n   \n   ⚠️ Rischi: Minore liquidità in fasi di stress, beta elevato (maggiore volatilità vs large cap), sensibilità a recessioni.\n\n───────────────────────────────────────────────────\n👁 WATCHLIST — Da monitorare\n───────────────────────────────────────────────────\n\n1. **ZPRV.DE** (SPDR MSCI USA Small Cap Value Weighted) — Performance stellare (+26.3%) ma AUM limitato (€1.03B) e concentrazione geografica/stilistica elevata. Monitorare per ingresso tattico su conferma trend value USA.\n\n2. **VEUR.AS** (Vanguard FTSE Developed Europe) — Esposizione pura Europa (+15.2%), interessante se si anticipa recupero relativo vs USA. Attualmente Europa sconta già molto pessimismo, possibile mean reversion.\n\n3. **EXSA.DE** (iShares STOXX Europe 600) — Alternativa più liquida (€10.6B AUM) a VEUR per chi preferisce iShares. Distribuzione dividendi vs accumulo.\n\n4. **XDEM.DE** (Xtrackers MSCI World Momentum) — Approccio factor (momentum) può complementare quality in fasi trending. Performance modesta (+12.0%) suggerisce mercato laterale, non ideale per momentum puro.\n\n5. **EXS1.DE / DBXD.DE** (DAX ETF) — Performance debole (+7.2%) riflette difficoltà manifatturiero tedesco. Da monitorare per ingresso contrarian se fondamentali Germania migliorano.\n\n───────────────────────────────────────────────────\n⭐ CONVERGENZA INTER-AGENTE\n───────────────────────────────────────────────────\n\nI seguenti asset appaiono anche nei report degli altri agenti questa settimana, segnale di interesse multiplo:\n**IT, BBWI, CHRD, PARR, REP.MC, AMAT, ANET, AVGO, KDP, LRCX**\n\nLa convergenza su titoli tecnologici (AMAT, ANET, AVGO, LRCX) e semiconduttori suggerisce che altri approcci (momentum, value, growth) stiano identificando opportunità nel tech che i nostri filtri quality stringenti non hanno ancora validato — possibile segnale di attesa per correzioni valutative o miglioramento margini. I nomi consumer (BBWI, KDP) e industriali (PARR, CHRD) indicano interesse cross-settoriale, meritevole di deep dive qualitativo nei prossimi cicli di screening.\n\n───────────────────────────────────────────────────\n\n**Nota metodologica**: L'assenza di singoli titoli quality questa settimana non è un limite ma una feature della disciplina. Gli ETF proposti offrono esposizione quality \"embedded\" attraverso index weighting verso società con capitalizzazioni maggiori (proxy di stabilità) e rebalancing automatico. Per il quality investor paziente, questo è un momento di accumulazione sistematica via ETF mentre si attende il setup ideale su singoli nomi."
+}

@@ -1,7 +1,7 @@
 {
   "agent": "value",
-  "date": "2026-11-26",
-  "timestamp": "2026-11-26T16:16:15.317059",
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T19:04:28.857916",
   "stats": {
     "total_candidates": 5,
     "total_etf": 3
@@ -13,11 +13,11 @@
       "sector": "Technology",
       "country": "United States",
       "exchange": "NYQ",
-      "price": 184.8,
-      "market_cap": 11657434112.0,
-      "pe_ratio": 13.237823,
-      "pb_ratio": -339.08255,
-      "ev_ebitda": 9.387,
+      "price": 186.19,
+      "market_cap": 11745117184.0,
+      "pe_ratio": 13.214336,
+      "pb_ratio": -341.63303,
+      "ev_ebitda": 9.465,
       "roe": 3.65755,
       "roic": null,
       "operating_margin": 0.20263,
@@ -25,7 +25,7 @@
       "revenue_growth_1y": -0.013,
       "dividend_yield": 0.0,
       "earnings_positive": true,
-      "score": 227.234
+      "score": 228.928
     },
     {
       "ticker": "BBWI",
@@ -33,19 +33,19 @@
       "sector": "Consumer Cyclical",
       "country": "United States",
       "exchange": "NYQ",
-      "price": 19.64,
-      "market_cap": 3885277952.0,
-      "pe_ratio": 5.4254146,
-      "pb_ratio": -3.5178218,
-      "ev_ebitda": 6.332,
+      "price": 18.94,
+      "market_cap": 3746800896.0,
+      "pe_ratio": 5.023873,
+      "pb_ratio": -3.3924413,
+      "ev_ebitda": 6.461,
       "roe": null,
       "roic": null,
       "operating_margin": 0.14333001,
       "debt_equity": null,
       "revenue_growth_1y": -0.011,
-      "dividend_yield": 4.07,
+      "dividend_yield": 3.91,
       "earnings_positive": true,
-      "score": 4.45
+      "score": 4.381
     },
     {
       "ticker": "CHRD",
@@ -53,19 +53,19 @@
       "sector": "Energy",
       "country": "United States",
       "exchange": "NMS",
-      "price": 132.9,
-      "market_cap": 7068045824.0,
-      "pe_ratio": 8.342749,
-      "pb_ratio": 0.8631832,
-      "ev_ebitda": 2.827,
+      "price": 136.05,
+      "market_cap": 7235573248.0,
+      "pe_ratio": 8.540489,
+      "pb_ratio": 0.88364244,
+      "ev_ebitda": 2.849,
       "roe": 0.11013,
       "roic": null,
       "operating_margin": 0.18927,
       "debt_equity": 0.18222000000000002,
       "revenue_growth_1y": 0.29,
-      "dividend_yield": 3.91,
+      "dividend_yield": 3.88,
       "earnings_positive": true,
-      "score": 2.503
+      "score": 2.474
     },
     {
       "ticker": "PARR",
@@ -73,11 +73,11 @@
       "sector": "Energy",
       "country": "United States",
       "exchange": "NYQ",
-      "price": 59.62,
-      "market_cap": 2985588224.0,
-      "pe_ratio": 3.124738,
-      "pb_ratio": 1.2597992,
-      "ev_ebitda": 2.243,
+      "price": 61.93,
+      "market_cap": 3101266176.0,
+      "pe_ratio": 3.1758974,
+      "pb_ratio": 1.3086107,
+      "ev_ebitda": 2.289,
       "roe": 0.49907002,
       "roic": null,
       "operating_margin": 0.1308,
@@ -85,7 +85,7 @@
       "revenue_growth_1y": 0.516,
       "dividend_yield": 0.0,
       "earnings_positive": true,
-      "score": 2.361
+      "score": 2.32
     },
     {
       "ticker": "REP.MC",
@@ -93,19 +93,19 @@
       "sector": "Energy",
       "country": "Spain",
       "exchange": "MCE",
-      "price": 27.86,
-      "market_cap": 29356574720.0,
-      "pe_ratio": 4.94849,
-      "pb_ratio": 1.205643,
-      "ev_ebitda": 3.362,
+      "price": 28.53,
+      "market_cap": 30062565376.0,
+      "pe_ratio": 5.0674953,
+      "pb_ratio": 1.2346374,
+      "ev_ebitda": 3.409,
       "roe": 0.21069999,
       "roic": null,
       "operating_margin": 0.14936,
       "debt_equity": 0.42530999999999997,
       "revenue_growth_1y": 0.518,
-      "dividend_yield": 3.84,
+      "dividend_yield": 3.78,
       "earnings_positive": true,
-      "score": 2.205
+      "score": 2.173
     }
   ],
   "top_etf": [
@@ -115,7 +115,7 @@
       "category": "N/A",
       "total_assets": 88843730944.0,
       "expense_ratio": null,
-      "return_1y": 0.13336099398301626,
+      "return_1y": 0.1631323131551802,
       "score": 1.2
     },
     {
@@ -124,7 +124,7 @@
       "category": "N/A",
       "total_assets": 8076131840.0,
       "expense_ratio": null,
-      "return_1y": 0.14275659446745925,
+      "return_1y": 0.1524602102291768,
       "score": 1.2
     },
     {
@@ -133,9 +133,9 @@
       "category": "N/A",
       "total_assets": 9952594944.0,
       "expense_ratio": null,
-      "return_1y": 0.13195551974493597,
+      "return_1y": 0.20272723111239346,
       "score": 1.2
     }
   ],
-  "report_text": "═══════════════════════════════════════════════════\n🔵 VALUE AGENT | 26 November 2026\n═══════════════════════════════════════════════════\n\n📊 EXECUTIVE SUMMARY\n\nIl mercato di novembre 2026 presenta opportunità interessanti nel settore energetico, dove i fondamentali solidi si accompagnano a valutazioni compresse, e in segmenti difensivi come assicurazioni e servizi finanziari specializzati. La crescita dei ricavi nel comparto energetico (+29-52% per alcuni candidati) riflette un contesto favorevole, mentre emergono occasioni in società con forte generazione di cassa e dividendi sostenibili. La presenza di multipli estremamente bassi (P/E sotto 10) in aziende profittevoli segnala possibili situazioni di sottovalutazione da esplorare.\n\nCandidati analizzati: 10 azioni + 10 ETF → Proposte finali: 8 (5 azioni + 3 ETF)\n\n───────────────────────────────────────────────────\n📈 TOP PICKS — AZIONI (max 5)\n───────────────────────────────────────────────────\n\n1. CHRD — Chord Energy Corporation\n   Settore: Energy | Mercato: NMS | Paese: United States\n   Prezzo: USD 132.9 | Market Cap: 7.1B\n   \n   Metriche chiave:\n   • P/E: 8.34 | P/B: 0.86 | EV/EBITDA: 2.83\n   • ROE: 11.0% | Margine op.: 18.9% | D/E: 0.18\n   • Crescita ricavi 1Y: +29.0% | Dividendo: 3.91%\n   \n   Analisi: Chord Energy rappresenta un caso da manuale di value investing nel settore E&P. \n   Con un EV/EBITDA di appena 2.83 e un P/E di 8.34, la società scambia a multipli significativamente \n   inferiori ai peers mentre genera forte free cash flow ($870M) e mantiene un bilancio solido con \n   D/E di solo 0.18. La crescita dei ricavi del 29% e degli utili del 45.6% nel Williston Basin, \n   combinata con un dividendo del 3.91%, offre un mix attraente di value e rendimento. L'azienda \n   beneficia dell'efficienza operativa in un bacino maturo e della disciplina di capitale.\n   \n   ⚠️ Rischi principali: Volatilità dei prezzi del petrolio; esposizione geografica concentrata \n   sul Williston Basin che limita la diversificazione geologica.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n2. PARR — Par Pacific Holdings, Inc.\n   Settore: Energy | Mercato: NYQ | Paese: United States\n   Prezzo: USD 59.62 | Market Cap: 3.0B\n   \n   Metriche chiave:\n   • P/E: 3.12 | P/B: 1.26 | EV/EBITDA: 2.24\n   • ROE: 49.9% | Margine op.: 13.1% | D/E: 0.37\n   • Crescita ricavi 1Y: +51.6% | Dividendo: N/A\n   \n   Analisi: Par Pacific presenta multipli straordinariamente compressi con un P/E di 3.12, \n   il più basso del panel, mentre genera un ROE eccezionale del 49.9%. L'integrazione verticale \n   nel downstream (raffinazione, retail, logistica) fornisce diversificazione e margini difendibili. \n   La crescita esplosiva dei ricavi (+51.6%) e la forte generazione di FCF ($771M) su una capitalizzazione \n   di $3B evidenziano un significativo gap valutativo. Il bilancio è robusto (current ratio 1.65, D/E 0.37) \n   e l'esposizione geografica alle Hawaii e West Coast offre dinamiche di pricing favorevoli.\n   \n   ⚠️ Rischi principali: Margini di raffinazione ciclici e volatili; esposizione geografica \n   concentrata che può amplificare gli shock di domanda locali.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n3. ESNT — Essent Group Ltd.\n   Settore: Financial Services | Mercato: NYQ | Paese: Bermuda\n   Prezzo: USD 66.17 | Market Cap: 5.8B\n   \n   Metriche chiave:\n   • P/E: 9.04 | P/B: 1.06 | EV/EBITDA: 6.58\n   • ROE: 12.0% | Margine op.: 61.6% | D/E: 0.09\n   • Crescita ricavi 1Y: +20.0% | Dividendo: 2.12%\n   \n   Analisi: Essent è un assicuratore specializzato in mortgage insurance con margini operativi \n   eccezionali (61.6%) che riflettono un modello di business scalabile e ad alta redditività. \n   Il P/B di 1.06 appare attraente per una società finanziaria con ROE del 12% in crescita. \n   La crescita dei ricavi del 20% beneficia del mercato immobiliare USA e dell'espansione del portafoglio \n   assicurato. Il bilancio è conservativo (D/E 0.09) e la forte generazione di cassa ($888M FCF) \n   supporta dividendi sostenibili e potenziali buyback. Il settore mortgage insurance offre barriere \n   all'entrata regolamentari significative.\n   \n   ⚠️ Rischi principali: Ciclicalità del mercato immobiliare; potenziale incremento dei default \n   in caso di recessione economica o correzione dei prezzi delle case.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n4. PLAB — Photronics, Inc.\n   Settore: Technology | Mercato: NMS | Paese: United States\n   Prezzo: USD 25.03 | Market Cap: 1.5B\n   \n   Metriche chiave:\n   • P/E: 8.91 | P/B: 1.14 | EV/EBITDA: 4.64\n   • ROE: 13.8% | Margine op.: 22.5% | D/E: 0.00\n   • Crescita ricavi 1Y: +2.7% | Dividendo: N/A\n   \n   Analisi: Photronics è un produttore di photomask per semiconduttori con una posizione di nicchia \n   nel mercato tech, scambiando a multipli value (P/E 8.91) tipicamente riservati a settori maturi. \n   Il bilancio è eccezionale con debito praticamente nullo (D/E 0.00) e liquidità abbondante \n   (current ratio 4.94), offrendo resilienza finanziaria notevole. I margini operativi del 22.5% \n   e netti del 19% riflettono un business difendibile con clientela high-tech. La valutazione appare \n   dislocata rispetto alla qualità del business, probabilmente per preoccupazioni cicliche sul settore \n   semiconductor che potrebbero creare opportunità di ingresso.\n   \n   ⚠️ Rischi principali: Ciclicalità del settore semiconduttori; dipendenza da pochi grandi clienti \n   che può generare volatilità nei ricavi.\n   \n   Giudizio: INTERESSANTE ⭐⭐\n\n5. REP.MC — Repsol, S.A.\n   Settore: Energy | Mercato: MCE | Paese: Spain\n   Prezzo: EUR 27.86 | Market Cap: 29.4B\n   \n   Metriche chiave:\n   • P/E: 4.95 | P/B: 1.21 | EV/EBITDA: 3.36\n   • ROE: 21.1% | Margine op.: 14.9% | D/E: 0.43\n   • Crescita ricavi 1Y: +51.8% | Dividendo: 3.84%\n   \n   Analisi: Repsol è un'integrated oil europea di qualità che scambia a multipli fortemente \n   depressi (P/E 4.95) nonostante un ROE del 21.1% e una crescita dei ricavi superiore al 50%. \n   L'integrazione verticale (upstream, downstream, customer) offre diversificazione e stabilità. \n   Il dividendo del 3.84% è sostenibile dato l'FCF di €1.8B, mentre il bilancio rimane gestibile \n   (D/E 0.43). La transizione energetica verso idrogeno e biofuels sostenibili posiziona Repsol \n   strategicamente per il futuro. La valutazione riflette lo scetticismo del mercato sugli oil majors \n   europei, creando un gap interessante tra prezzo e valore intrinseco.\n   \n   ⚠️ Rischi principali: Transizione energetica e pressioni ESG; esposizione a economie emergenti \n   (Perù) con rischi geopolitici e regolamentari.\n   \n   Giudizio: INTERESSANTE ⭐⭐\n\n───────────────────────────────────────────────────\n🧩 TOP PICKS — ETF (max 3)\n───────────────────────────────────────────────────\n\n1. ZPRV.DE — State Street SPDR MSCI USA Small Cap Value Weighted UCITS ETF USD Acc\n   Categoria: N/A | Exchange: GER\n   AUM: 1.0B | TER: N/A | Rendimento 1Y: 25.1%\n   \n   Analisi: Questo ETF offre esposizione pura alla strategia value su small cap USA, \n   un segmento storicamente capace di sovraperformare nel lungo periodo. Il rendimento \n   1Y del 25.1% riflette il recupero del value investing dopo anni di sottoperformance. \n   L'AUM di oltre $1B garantisce liquidità adeguata. Perfettamente allineato con la filosofia \n   value per catturare il premio dimensionale e value simultaneamente.\n   ⚠️ Rischi: Maggiore volatilità delle small cap; sensibilità a recessioni economiche.\n\n2. IUSN.DE — iShares MSCI World Small Cap UCITS ETF USD (Acc)\n   Categoria: N/A | Exchange: GER\n   AUM: 9.0B | TER: N/A | Rendimento 1Y: 17.5%\n   \n   Analisi: Diversificazione globale sulle small cap con un AUM robusto di $9B che assicura \n   efficienza nell'esecuzione. Il rendimento del 17.5% dimostra il potenziale delle società \n   a minore capitalizzazione. Complementare a strategie value per catturare inefficienze \n   di pricing tipiche del segmento small cap meno seguito dagli analisti.\n   ⚠️ Rischi: Esposizione a mercati diversi con rischi valutari; minore liquidità delle \n   singole componenti.\n\n3. VWCE.DE — Vanguard FTSE All-World UCITS ETF USD Accumulation\n   Categoria: N/A | Exchange: GER\n   AUM: 88.8B | TER: N/A | Rendimento 1Y: 13.3%\n   \n   Analisi: Core holding per eccellenza con esposizione globale diversificata su oltre 3.900 \n   titoli. L'AUM gigantesco di $88.8B e la struttura Vanguard garantiscono costi minimi e \n   tracking error contenuto. Accumulation share ottimale per efficienza fiscale. Ideale come \n   base di portafoglio da affiancare a posizioni value tattiche più concentrate.\n   ⚠️ Rischi: Performance allineata al mercato globale senza alfa; nessuna protezione in \n   fasi di bear market generalizzato.\n\n───────────────────────────────────────────────────\n👁 WATCHLIST — Da monitorare (max 5)\n───────────────────────────────────────────────────\n\n• **IT (Gartner)** — P/E attraente (13.24) e strong FCF ($1.1B), ma il P/B estremamente negativo (-339) segnala problematiche di bilancio che richiedono analisi approfondita della struttura patrimoniale prima di un ingresso.\n\n• **BBWI (Bath & Body Works)** — Multipli molto bassi (P/E 5.43) e dividendo del 4.07%, ma ricavi in calo (-1.1%) e EPS in caduta (-48.9%) richiedono evidenze di stabilizzazione del business prima di considerarlo un'opportunità value.\n\n• **BZU.MI (Buzzi)** — Solidi fondamentali nel cemento con bilancio eccellente (D/E 0.07), ma margini sotto pressione (-15.3% EPS) in un settore ciclico. Da monitorare per segnali di ripresa dell'edilizia europea.\n\n• **ALL (Allstate)** — Insurance di qualità con forte profittabilità (ROE 38.9%), ma il P/B di 2.23 eccede i parametri value. Interessante in caso di correzione verso 1.5x book value.\n\n• **STRA (Strategic Education)** — P/E eccessivo (166.7) nonostante P/B e EV/EBITDA attraenti. Il margine netto irrisorio (0.74%) suggerisce fase di transizione. Da rivalutare quando la redditività si normalizza.\n\n═══════════════════════════════════════════════════"
+  "report_text": "═══════════════════════════════════════════════════\n🔵 VALUE AGENT | 30 November 2026\n═══════════════════════════════════════════════════\n\n📊 EXECUTIVE SUMMARY\n\nIl panorama attuale evidenzia eccellenti opportunità nel settore energetico, con valutazioni compresse nonostante fondamentali solidi e forte generazione di cassa. Emergono anche occasioni interessanti nei servizi finanziari specializzati (assicurazioni ipotecarie) e in aziende tecnologiche con multipli controciclici. La debolezza del retail ciclico offre valutazioni estreme che richiedono però cautela data l'incertezza macroeconomica. Gli ETF proposti privilegiano diversificazione geografica e fattoriale.\n\nCandidati analizzati: 10 azioni + 10 ETF → Proposte finali: 8\n\n───────────────────────────────────────────────────\n📈 TOP PICKS — AZIONI (max 5)\n───────────────────────────────────────────────────\n\n1. PARR — Par Pacific Holdings, Inc.\n   Settore: Energy | Mercato: NYQ | Paese: United States\n   Prezzo: USD 61.93 | Market Cap: 3.1B\n   \n   Metriche chiave:\n   • P/E: 3.18 | P/B: 1.31 | EV/EBITDA: 2.29\n   • ROE: 49.9% | Margine op.: 13.1% | D/E: 0.37\n   • Crescita ricavi 1Y: +51.6% | Dividendo: N/A\n   \n   Analisi: Raffineria energetica con valutazioni estremamente compresse\n   e rendimento sul capitale eccezionale. La combinazione di P/E sotto 4x\n   e ROE vicino al 50% rappresenta un'anomalia significativa. L'integrazione\n   verticale (raffinazione, retail, logistica) fornisce stabilità operativa.\n   La forte crescita dei ricavi (+51.6%) riflette il successo del\n   posizionamento nei mercati regionali Hawaii e Wyoming. FCF robusto (771M)\n   con bilancio sano (D/E 0.37).\n   \n   ⚠️ Rischi principali: Volatilità dei crack spread petroliferi;\n   esposizione geografica concentrata su mercati isolati vulnerabili a\n   shock logistici.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n2. CHRD — Chord Energy Corporation\n   Settore: Energy | Mercato: NMS | Paese: United States\n   Prezzo: USD 136.05 | Market Cap: 7.2B\n   \n   Metriche chiave:\n   • P/E: 8.54 | P/B: 0.88 | EV/EBITDA: 2.85\n   • ROE: 11.0% | Margine op.: 18.9% | D/E: 0.18\n   • Crescita ricavi 1Y: +29.0% | Dividendo: 3.88%\n   \n   Analisi: Producer indipendente E&P focalizzato sul Williston Basin con\n   valutazioni molto attraenti. EV/EBITDA a 2.85x e P/B sotto valore di libro\n   indicano significativo margine di sicurezza. Il dividend yield del 3.88%\n   è sostenibile grazie all'FCF di 870M. La disciplina finanziaria (D/E 0.18)\n   contraddistingue l'azienda rispetto ai peer storicamente sovra-indebitati.\n   La crescita organica (+29% ricavi, +45.6% EPS) è eccezionale.\n   \n   ⚠️ Rischi principali: Sensibilità ai prezzi WTI; rischio geologico\n   concentrato su singolo bacino produttivo.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n3. REP.MC — Repsol, S.A.\n   Settore: Energy | Mercato: MCE | Paese: Spain\n   Prezzo: EUR 28.53 | Market Cap: 30.1B\n   \n   Metriche chiave:\n   • P/E: 5.07 | P/B: 1.23 | EV/EBITDA: 3.41\n   • ROE: 21.1% | Margine op.: 14.9% | D/E: 0.43\n   • Crescita ricavi 1Y: +51.8% | Dividendo: 3.78%\n   \n   Analisi: Major energetica integrata con valutazione deep value nonostante\n   posizionamento in transizione energetica. P/E 5x con ROE superiore al 20%\n   rappresenta dislocazione significativa. L'integrazione upstream-downstream\n   offre resilienza attraverso i cicli. La diversificazione geografica (Spagna,\n   Perù, USA, Portogallo) e il focus crescente su idrogeno e biocarburanti\n   sintetici posizionano l'azienda per la transizione energetica. Bilancio\n   solido e dividend yield attraente.\n   \n   ⚠️ Rischi principali: Rischio normativo EU su transizione energetica;\n   esposizione geopolitica in mercati emergenti.\n   \n   Giudizio: FORTE INTERESSE ⭐⭐⭐\n\n4. ESNT — Essent Group Ltd.\n   Settore: Financial Services | Mercato: NYQ | Paese: Bermuda\n   Prezzo: USD 65.32 | Market Cap: 5.7B\n   \n   Metriche chiave:\n   • P/E: 8.92 | P/B: 1.04 | EV/EBITDA: 6.56\n   • ROE: 12.0% | Margine op.: 61.6% | D/E: 0.09\n   • Crescita ricavi 1Y: +20.0% | Dividendo: 2.12%\n   \n   Analisi: Assicuratore specializzato in mortgage insurance con margini\n   operativi eccezionali (61.6%) e modello di business altamente scalabile.\n   La combinazione di P/B vicino a 1x e margini elevati indica sottovalutazione.\n   Il bilancio praticamente privo di debito (D/E 0.09) fornisce resilienza\n   straordinaria. La crescita dei ricavi (+20%) beneficia del ciclo immobiliare\n   e della quota di mercato crescente. L'FCF di 888M supporta capitale deployment\n   disciplinato.\n   \n   ⚠️ Rischi principali: Ciclicalità del mercato immobiliare USA;\n   rischio normativo GSE (Fannie/Freddie).\n   \n   Giudizio: INTERESSANTE ⭐⭐\n\n5. PLAB — Photronics, Inc.\n   Settore: Technology | Mercato: NMS | Paese: United States\n   Prezzo: USD 27.14 | Market Cap: 1.6B\n   \n   Metriche chiave:\n   • P/E: 9.66 | P/B: 1.23 | EV/EBITDA: 5.01\n   • ROE: 13.8% | Margine op.: 22.5% | D/E: 0.00\n   • Crescita ricavi 1Y: +2.7% | Dividendo: N/A\n   \n   Analisi: Produttore di photomask per semiconduttori e FPD con posizione\n   oligopolistica in mercato specializzato ad alte barriere tecnologiche.\n   Il bilancio net cash (D/E 0.00) e current ratio 4.9x indicano solidità\n   estrema. I margini operativi del 22.5% riflettono potere di pricing.\n   La diversificazione geografica (USA, Taiwan, Cina, Korea) mitiga rischi\n   geopolitici. Valutazioni attraenti nel contesto di normalizzazione del\n   ciclo semiconduttori.\n   \n   ⚠️ Rischi principali: Ciclicalità semiconduttori; tensioni USA-Cina\n   su export controls tecnologici.\n   \n   Giudizio: INTERESSANTE ⭐⭐\n\n───────────────────────────────────────────────────\n🧩 TOP PICKS — ETF (max 3)\n───────────────────────────────────────────────────\n\n1. VWCE.DE — Vanguard FTSE All-World UCITS ETF USD Accumulation\n   Categoria: Global Equity | Exchange: GER\n   AUM: 88.8B | TER: N/A | Rendimento 1Y: +16.3%\n   \n   Analisi: Esposizione globale diversificata (paesi sviluppati + emergenti)\n   con massa critica eccezionale (88.8B AUM) che garantisce liquidità e costi\n   contenuti. La struttura ad accumulo ottimizza efficienza fiscale. Ideale\n   come core holding per bilanciare esposizioni settoriali specifiche delle\n   singole azioni value. Il rendimento 1Y solido conferma efficienza tracking.\n   \n   ⚠️ Rischi: Concentrazione implicita su mega-cap USA (limitata per value investor).\n\n2. IEMA.AS — iShares MSCI EM UCITS ETF USD (Acc)\n   Categoria: Emerging Markets | Exchange: AMS\n   AUM: 10.0B | TER: N/A | Rendimento 1Y: +20.3%\n   \n   Analisi: Esposizione pura a mercati emergenti con valutazioni storicamente\n   compresse rispetto a sviluppati. Performance 1Y superiore (+20.3%) riflette\n   recupero ciclico. La struttura ad accumulo massimizza compounding. Dimensione\n   fondo (10B) garantisce liquidità adeguata. Complementare alle posizioni energy\n   e value sviluppate per diversificazione geografica.\n   \n   ⚠️ Rischi: Volatilità valutaria EM; rischi geopolitici concentrati (Cina ~30%).\n\n3. ZPRV.DE — SPDR MSCI USA Small Cap Value Weighted UCITS ETF\n   Categoria: US Small Cap Value | Exchange: GER\n   AUM: 1.0B | TER: N/A | Rendimento 1Y: +26.3%\n   \n   Analisi: Esposizione pura a fattore value su small cap USA, segmento\n   storicamente outperformante in cicli di normalizzazione tassi. Performance\n   eccezionale (+26.3%) conferma momentum fattoriale. Dimensione contenuta\n   (1B AUM) ma adeguata. Perfetta complementarietà alla strategia: massimizza\n   esposizione value factor evitando sovrapposizione con large cap.\n   \n   ⚠️ Rischi: Liquidità inferiore vs large cap; sensibilità a recessione USA.\n\n───────────────────────────────────────────────────\n👁 WATCHLIST — Da monitorare (max 5)\n───────────────────────────────────────────────────\n\n• **IT (Gartner)** — Metriche value eccellenti (P/E 13.2, EV/EBITDA 9.5) \n  ma P/B negativo anomalo (-341x) richiede approfondimento struttura capitale. \n  Monitorare per chiarimenti bilancio.\n\n• **BBWI (Bath & Body Works)** — Valutazione estrema (P/E 5.0, dividend 3.9%) \n  ma calo EPS -48.9% e ricavi -1.1% indicano stress operativo retail. \n  Attendere stabilizzazione margini prima di entry.\n\n• **NMIH (NMI Holdings)** — Ottimi fondamentali (P/E 7.7, ROE 15.1%, D/E 0.16) \n  nel mortgage insurance. Simile a ESNT ma più piccola (2.9B cap). \n  Opportunità se emerge sconto vs peer.\n\n• **BZU.MI (Buzzi)** — Cemento italiano con metriche solide (P/E 9.4, D/E 0.07, \n  current ratio 4.4) ma crescita piatta. Interessante per portfolio europeo \n  se si materializza recovery edilizio.\n\n• **STRA (Strategic Education)** — P/E anomalo 160x distorce valutazione \n  nonostante P/B attraente (0.77). Settore education difensivo con dividend 4.4%. \n  Monitorare normalizzazione earnings.\n\n═══════════════════════════════════════════════════"
 }

@@ -1,42 +1,42 @@
 {
-  "updated": "2026-11-26T16:18:25.065166",
+  "updated": "2026-11-30T19:06:32.862882",
   "prices": {
-    "P911.DE": 45.32,
-    "BA": 164.53,
-    "NVDA": 149.3,
-    "MB.MI": 25.74,
-    "IRE.MI": 2.328,
-    "ENI.MI": 24.185,
-    "ABNB": 172.15,
-    "SL.MI": 37.92,
-    "IF.MI": 9.48,
-    "ISP.MI": 5.66,
-    "META": 609.89,
-    "BABA": 86.26,
-    "DHER.DE": 36.92,
-    "MSFT": 489.93,
-    "DAL": 82.95,
-    "XOM": 158.08,
-    "BMPS.MI": 10.738,
-    "FCT.MI": 11.485,
-    "AAPL": 355.58,
-    "AIR.PA": 195.14,
-    "RACE.MI": 373.65,
-    "BFF.MI": 1.216,
-    "RCS.MI": 0.825,
-    "BRE.MI": 9.435,
-    "FRVIA.PA": 8.604,
-    "CPRI": 17.99,
-    "AGS.BR": 76.35,
-    "TIT.MI": 5.359,
-    "ASML.AS": 1180.2,
-    "JUVE.MI": 1.3655,
-    "AMZN": 244.43,
-    "UCG.MI": 74.36,
-    "SPM.MI": 4.4475,
-    "NU": 12.36,
-    "STLAM.MI": 3.5225,
-    "IVG.MI": 14.365
+    "IRE.MI": 2.316,
+    "XOM": 162.395,
+    "P911.DE": 45.36,
+    "META": 632.78,
+    "DHER.DE": 37.51,
+    "AGS.BR": 77.65,
+    "AMZN": 257.87,
+    "RCS.MI": 0.844,
+    "IF.MI": 9.645,
+    "ENI.MI": 24.675,
+    "BFF.MI": 1.173,
+    "FRVIA.PA": 8.764,
+    "NVDA": 150.76,
+    "UCG.MI": 76.24,
+    "AIR.PA": 193.54,
+    "AAPL": 355.13,
+    "SPM.MI": 4.688,
+    "BABA": 88.635,
+    "BRE.MI": 9.15,
+    "DAL": 84.295,
+    "IVG.MI": 14.345,
+    "STLAM.MI": 3.4275,
+    "MB.MI": 25.78,
+    "ISP.MI": 5.696,
+    "RACE.MI": 369.5,
+    "BMPS.MI": 10.758,
+    "TIT.MI": 5.388,
+    "BA": 170.445,
+    "SL.MI": 39.5,
+    "CPRI": 18.29,
+    "FCT.MI": 12.035,
+    "ABNB": 178.06,
+    "ASML.AS": 1222.0,
+    "MSFT": 488.8,
+    "JUVE.MI": 1.287,
+    "NU": 12.925
   },
   "positions": [
     {
@@ -47,10 +47,10 @@
       "refValue": 180900.0,
       "sector": "Luxury / Nautica",
       "ptf": "ISP",
-      "currentPrice": 37.92,
-      "currentValue": 189600.0,
-      "pnlAbs": 8700.0,
-      "pnlPct": 4.809286898839138
+      "currentPrice": 39.5,
+      "currentValue": 197500.0,
+      "pnlAbs": 16600.0,
+      "pnlPct": 9.176340519624102
     },
     {
       "id": "SPM_ISP",
@@ -60,10 +60,10 @@
       "refValue": 144338.8,
       "sector": "Oil & Gas Services",
       "ptf": "ISP",
-      "currentPrice": 4.4475,
-      "currentValue": 148324.125,
-      "pnlAbs": 3985.3250000000116,
-      "pnlPct": 2.761090573012947
+      "currentPrice": 4.688,
+      "currentValue": 156344.8,
+      "pnlAbs": 12006.0,
+      "pnlPct": 8.317929759704253
     },
     {
       "id": "NVDA_ISP",
@@ -73,10 +73,10 @@
       "refValue": 114010.21,
       "sector": "Semiconduttori / AI",
       "ptf": "ISP",
-      "currentPrice": 149.3,
-      "currentValue": 100031.00000000001,
-      "pnlAbs": -13979.209999999992,
-      "pnlPct": -12.2613667670641
+      "currentPrice": 150.76,
+      "currentValue": 101009.2,
+      "pnlAbs": -13001.01000000001,
+      "pnlPct": -11.403373434712567
     },
     {
       "id": "AGS_ISP",
@@ -86,10 +86,10 @@
       "refValue": 84660.0,
       "sector": "Assicurazioni",
       "ptf": "ISP",
-      "currentPrice": 76.35,
-      "currentValue": 91620.0,
-      "pnlAbs": 6960.0,
-      "pnlPct": 8.22111977321049
+      "currentPrice": 77.65,
+      "currentValue": 93180.0,
+      "pnlAbs": 8520.0,
+      "pnlPct": 10.063784549964565
     },
     {
       "id": "RACE1_ISP",
@@ -99,10 +99,10 @@
       "refValue": 83325.0,
       "sector": "Luxury Vehicles",
       "ptf": "ISP",
-      "currentPrice": 373.65,
-      "currentValue": 93412.5,
-      "pnlAbs": 10087.5,
-      "pnlPct": 12.106210621062106
+      "currentPrice": 369.5,
+      "currentValue": 92375.0,
+      "pnlAbs": 9050.0,
+      "pnlPct": 10.861086108610861
     },
     {
       "id": "AMZN_ISP",
@@ -112,10 +112,10 @@
       "refValue": 63584.38,
       "sector": "E-commerce / Cloud",
       "ptf": "ISP",
-      "currentPrice": 244.43,
-      "currentValue": 73329.0,
-      "pnlAbs": 9744.620000000003,
-      "pnlPct": 15.325493462388096
+      "currentPrice": 257.87,
+      "currentValue": 77361.0,
+      "pnlAbs": 13776.620000000003,
+      "pnlPct": 21.66667348175763
     },
     {
       "id": "AAPL_ISP",
@@ -125,10 +125,10 @@
       "refValue": 40433.61,
       "sector": "Consumer Tech",
       "ptf": "ISP",
-      "currentPrice": 355.58,
-      "currentValue": 53337.0,
-      "pnlAbs": 12903.39,
-      "pnlPct": 31.91253514093844
+      "currentPrice": 355.13,
+      "currentValue": 53269.5,
+      "pnlAbs": 12835.89,
+      "pnlPct": 31.745594815798047
     },
     {
       "id": "ASML_ISP",
@@ -138,10 +138,10 @@
       "refValue": 40370.0,
       "sector": "Semicond. Equipment",
       "ptf": "ISP",
-      "currentPrice": 1180.2,
-      "currentValue": 29505.0,
-      "pnlAbs": -10865.0,
-      "pnlPct": -26.913549665593262
+      "currentPrice": 1222.0,
+      "currentValue": 30550.0,
+      "pnlAbs": -9820.0,
+      "pnlPct": -24.324993807282635
     },
     {
       "id": "RACE2_ISP",
@@ -151,10 +151,10 @@
       "refValue": 36985.6,
       "sector": "Luxury Vehicles",
       "ptf": "ISP",
-      "currentPrice": 373.65,
-      "currentValue": 41101.5,
-      "pnlAbs": 4115.9000000000015,
-      "pnlPct": 11.128385101228591
+      "currentPrice": 369.5,
+      "currentValue": 40645.0,
+      "pnlAbs": 3659.4000000000015,
+      "pnlPct": 9.894120955182562
     },
     {
       "id": "TIT_ISP",
@@ -164,10 +164,10 @@
       "refValue": 32520.0,
       "sector": "Telecomunicazioni",
       "ptf": "ISP",
-      "currentPrice": 5.359,
-      "currentValue": 21436.0,
-      "pnlAbs": -11084.0,
-      "pnlPct": -34.083640836408364
+      "currentPrice": 5.388,
+      "currentValue": 21552.0,
+      "pnlAbs": -10968.0,
+      "pnlPct": -33.72693726937269
     },
     {
       "id": "BABA_ISP",
@@ -177,10 +177,10 @@
       "refValue": 25190.6,
       "sector": "Tech / E-comm. Cina",
       "ptf": "ISP",
-      "currentPrice": 86.26,
-      "currentValue": 25878.0,
-      "pnlAbs": 687.4000000000015,
-      "pnlPct": 2.7287956618738796
+      "currentPrice": 88.635,
+      "currentValue": 26590.5,
+      "pnlAbs": 1399.9000000000015,
+      "pnlPct": 5.557231665780098
     },
     {
       "id": "META_ISP",
@@ -190,10 +190,10 @@
       "refValue": 22909.71,
       "sector": "Social Media",
       "ptf": "ISP",
-      "currentPrice": 609.89,
-      "currentValue": 27445.05,
-      "pnlAbs": 4535.34,
-      "pnlPct": 19.79658406850196
+      "currentPrice": 632.78,
+      "currentValue": 28475.1,
+      "pnlAbs": 5565.389999999999,
+      "pnlPct": 24.292712565981848
     },
     {
       "id": "STLA1_ISP",
@@ -203,10 +203,10 @@
       "refValue": 12620.0,
       "sector": "Automobile",
       "ptf": "ISP",
-      "currentPrice": 3.5225,
-      "currentValue": 8806.25,
-      "pnlAbs": -3813.75,
-      "pnlPct": -30.21988906497623
+      "currentPrice": 3.4275,
+      "currentValue": 8568.75,
+      "pnlAbs": -4051.25,
+      "pnlPct": -32.10182250396196
     },
     {
       "id": "BFF_ISP",
@@ -216,10 +216,10 @@
       "refValue": 12384.0,
       "sector": "Bancario / Factoring",
       "ptf": "ISP",
-      "currentPrice": 1.216,
-      "currentValue": 4864.0,
-      "pnlAbs": -7520.0,
-      "pnlPct": -60.72351421188631
+      "currentPrice": 1.173,
+      "currentValue": 4692.0,
+      "pnlAbs": -7692.0,
+      "pnlPct": -62.1124031007752
     },
     {
       "id": "DAL_ISP",
@@ -229,10 +229,10 @@
       "refValue": 12151.18,
       "sector": "Compagnie Aeree",
       "ptf": "ISP",
-      "currentPrice": 82.95,
-      "currentValue": 12442.5,
-      "pnlAbs": 291.3199999999997,
-      "pnlPct": 2.3974626332586606
+      "currentPrice": 84.295,
+      "currentValue": 12644.25,
+      "pnlAbs": 493.0699999999997,
+      "pnlPct": 4.0577952100125225
     },
     {
       "id": "FCT_ISP",
@@ -242,10 +242,10 @@
       "refValue": 10880.0,
       "sector": "Cantieristica Nav.",
       "ptf": "ISP",
-      "currentPrice": 11.485,
-      "currentValue": 11485.0,
-      "pnlAbs": 605.0,
-      "pnlPct": 5.560661764705882
+      "currentPrice": 12.035,
+      "currentValue": 12035.0,
+      "pnlAbs": 1155.0,
+      "pnlPct": 10.615808823529411
     },
     {
       "id": "BA_ISP",
@@ -255,10 +255,10 @@
       "refValue": 9890.82,
       "sector": "Aerospazio / Difesa",
       "ptf": "ISP",
-      "currentPrice": 164.53,
-      "currentValue": 8226.5,
-      "pnlAbs": -1664.3199999999997,
-      "pnlPct": -16.826916271856124
+      "currentPrice": 170.445,
+      "currentValue": 8522.25,
+      "pnlAbs": -1368.5699999999997,
+      "pnlPct": -13.836769853257866
     },
     {
       "id": "MSFT_ISP",
@@ -268,10 +268,10 @@
       "refValue": 8526.35,
       "sector": "Software / Cloud",
       "ptf": "ISP",
-      "currentPrice": 489.93,
-      "currentValue": 12248.25,
-      "pnlAbs": 3721.8999999999996,
-      "pnlPct": 43.65173843438282
+      "currentPrice": 488.8,
+      "currentValue": 12220.0,
+      "pnlAbs": 3693.6499999999996,
+      "pnlPct": 43.32041260328276
     },
     {
       "id": "XOM_ISP",
@@ -281,10 +281,10 @@
       "refValue": 7189.14,
       "sector": "Petrolio & Gas",
       "ptf": "ISP",
-      "currentPrice": 158.08,
-      "currentValue": 9484.800000000001,
-      "pnlAbs": 2295.6600000000008,
-      "pnlPct": 31.93233126632672
+      "currentPrice": 162.395,
+      "currentValue": 9743.7,
+      "pnlAbs": 2554.5600000000004,
+      "pnlPct": 35.53359650806634
     },
     {
       "id": "NU_ISP",
@@ -294,10 +294,10 @@
       "refValue": 5943.49,
       "sector": "Fintech",
       "ptf": "ISP",
-      "currentPrice": 12.36,
-      "currentValue": 6180.0,
-      "pnlAbs": 236.51000000000022,
-      "pnlPct": 3.979311818477026
+      "currentPrice": 12.925,
+      "currentValue": 6462.5,
+      "pnlAbs": 519.0100000000002,
+      "pnlPct": 8.73241142830223
     },
     {
       "id": "CPRI_ISP",
@@ -307,10 +307,10 @@
       "refValue": 4139.92,
       "sector": "Moda / Lusso",
       "ptf": "ISP",
-      "currentPrice": 17.99,
-      "currentValue": 4497.5,
-      "pnlAbs": 357.5799999999999,
-      "pnlPct": 8.637364973236195
+      "currentPrice": 18.29,
+      "currentValue": 4572.5,
+      "pnlAbs": 432.5799999999999,
+      "pnlPct": 10.44899418346248
     },
     {
       "id": "DHER_ISP",
@@ -320,10 +320,10 @@
       "refValue": 3607.0,
       "sector": "Food Delivery Tech",
       "ptf": "ISP",
-      "currentPrice": 36.92,
-      "currentValue": 3692.0,
-      "pnlAbs": 85.0,
-      "pnlPct": 2.3565289714444138
+      "currentPrice": 37.51,
+      "currentValue": 3751.0,
+      "pnlAbs": 144.0,
+      "pnlPct": 3.99223731632936
     },
     {
       "id": "ABNB_ISP",
@@ -333,10 +333,10 @@
       "refValue": 3251.89,
       "sector": "Hospitality Tech",
       "ptf": "ISP",
-      "currentPrice": 172.15,
-      "currentValue": 4303.75,
-      "pnlAbs": 1051.8600000000001,
-      "pnlPct": 32.34611256838332
+      "currentPrice": 178.06,
+      "currentValue": 4451.5,
+      "pnlAbs": 1199.6100000000001,
+      "pnlPct": 36.889624187780036
     },
     {
       "id": "STLA2_ISP",
@@ -346,10 +346,10 @@
       "refValue": 2060.13,
       "sector": "Automobile",
       "ptf": "ISP",
-      "currentPrice": 3.5225,
-      "currentValue": 1440.7024999999999,
-      "pnlAbs": -619.4275000000002,
-      "pnlPct": -30.06739865930792
+      "currentPrice": 3.4275,
+      "currentValue": 1401.8475,
+      "pnlAbs": -658.2825,
+      "pnlPct": -31.953444685529554
     },
     {
       "id": "CNHI_ISP",
@@ -372,10 +372,10 @@
       "refValue": 1208.72,
       "sector": "Sport / Intrattenimento",
       "ptf": "ISP",
-      "currentPrice": 1.3655,
-      "currentValue": 791.99,
-      "pnlAbs": -416.73,
-      "pnlPct": -34.47696737044146
+      "currentPrice": 1.287,
+      "currentValue": 746.4599999999999,
+      "pnlAbs": -462.2600000000001,
+      "pnlPct": -38.24376199616123
     },
     {
       "id": "IVG_ISP",
@@ -385,10 +385,10 @@
       "refValue": 530.1,
       "sector": "Veicoli Commerciali",
       "ptf": "ISP",
-      "currentPrice": 14.365,
-      "currentValue": 545.87,
-      "pnlAbs": 15.769999999999982,
-      "pnlPct": 2.9749103942652297
+      "currentPrice": 14.345,
+      "currentValue": 545.11,
+      "pnlAbs": 15.009999999999991,
+      "pnlPct": 2.831541218637991
     },
     {
       "id": "RCS_ISP",
@@ -398,10 +398,10 @@
       "refValue": 159.2,
       "sector": "Media",
       "ptf": "ISP",
-      "currentPrice": 0.825,
-      "currentValue": 139.42499999999998,
-      "pnlAbs": -19.775000000000006,
-      "pnlPct": -12.421482412060305
+      "currentPrice": 0.844,
+      "currentValue": 142.636,
+      "pnlAbs": -16.563999999999993,
+      "pnlPct": -10.404522613065323
     },
     {
       "id": "FRVIA_ISP",
@@ -411,10 +411,10 @@
       "refValue": 53.64,
       "sector": "Componenti Automotive",
       "ptf": "ISP",
-      "currentPrice": 8.604,
-      "currentValue": 51.623999999999995,
-      "pnlAbs": -2.0160000000000053,
-      "pnlPct": -3.7583892617449766
+      "currentPrice": 8.764,
+      "currentValue": 52.583999999999996,
+      "pnlAbs": -1.0560000000000045,
+      "pnlPct": -1.968680089485467
     },
     {
       "id": "P911_UCG",
@@ -424,10 +424,10 @@
       "refValue": 11637.5,
       "sector": "Luxury Vehicles",
       "ptf": "UCG",
-      "currentPrice": 45.32,
-      "currentValue": 11330.0,
-      "pnlAbs": -307.5,
-      "pnlPct": -2.6423200859291085
+      "currentPrice": 45.36,
+      "currentValue": 11340.0,
+      "pnlAbs": -297.5,
+      "pnlPct": -2.556390977443609
     },
     {
       "id": "FRVIA_UCG",
@@ -437,10 +437,10 @@
       "refValue": 302.8,
       "sector": "Componenti Automotive",
       "ptf": "UCG",
-      "currentPrice": 8.604,
-      "currentValue": 292.53599999999994,
-      "pnlAbs": -10.264000000000067,
-      "pnlPct": -3.3896961690885288
+      "currentPrice": 8.764,
+      "currentValue": 297.976,
+      "pnlAbs": -4.824000000000012,
+      "pnlPct": -1.5931307793923422
     },
     {
       "id": "MB_UCG",
@@ -450,10 +450,10 @@
       "refValue": 53200.0,
       "sector": "Bancario / Invest.",
       "ptf": "UCG",
-      "currentPrice": 25.74,
-      "currentValue": 51480.0,
-      "pnlAbs": -1720.0,
-      "pnlPct": -3.2330827067669174
+      "currentPrice": 25.78,
+      "currentValue": 51560.0,
+      "pnlAbs": -1640.0,
+      "pnlPct": -3.082706766917293
     },
     {
       "id": "ISP_UCG",
@@ -463,10 +463,10 @@
       "refValue": 27589.5,
       "sector": "Bancario / Retail",
       "ptf": "UCG",
-      "currentPrice": 5.66,
-      "currentValue": 25470.0,
-      "pnlAbs": -2119.5,
-      "pnlPct": -7.682270428967541
+      "currentPrice": 5.696,
+      "currentValue": 25632.0,
+      "pnlAbs": -1957.5,
+      "pnlPct": -7.095090523568749
     },
     {
       "id": "IRE_UCG",
@@ -476,10 +476,10 @@
       "refValue": 8320.0,
       "sector": "Utility Multi-Servizi",
       "ptf": "UCG",
-      "currentPrice": 2.328,
-      "currentValue": 7565.999999999999,
-      "pnlAbs": -754.0000000000009,
-      "pnlPct": -9.06250000000001
+      "currentPrice": 2.316,
+      "currentValue": 7526.999999999999,
+      "pnlAbs": -793.0000000000009,
+      "pnlPct": -9.53125000000001
     },
     {
       "id": "ENI_UCG",
@@ -489,10 +489,10 @@
       "refValue": 32568.0,
       "sector": "Petrolio & Gas",
       "ptf": "UCG",
-      "currentPrice": 24.185,
-      "currentValue": 38696.0,
-      "pnlAbs": 6128.0,
-      "pnlPct": 18.816015720953082
+      "currentPrice": 24.675,
+      "currentValue": 39480.0,
+      "pnlAbs": 6912.0,
+      "pnlPct": 21.223286661753868
     },
     {
       "id": "IF_UCG",
@@ -502,10 +502,10 @@
       "refValue": 11775.63,
       "sector": "Bancario / Factoring",
       "ptf": "UCG",
-      "currentPrice": 9.48,
-      "currentValue": 8048.52,
-      "pnlAbs": -3727.1099999999988,
-      "pnlPct": -31.651045421773606
+      "currentPrice": 9.645,
+      "currentValue": 8188.605,
+      "pnlAbs": -3587.0249999999996,
+      "pnlPct": -30.46142754145638
     },
     {
       "id": "UCG_UCG",
@@ -515,10 +515,10 @@
       "refValue": 39959.5,
       "sector": "Bancario",
       "ptf": "UCG",
-      "currentPrice": 74.36,
-      "currentValue": 36436.4,
-      "pnlAbs": -3523.0999999999985,
-      "pnlPct": -8.81667688534641
+      "currentPrice": 76.24,
+      "currentValue": 37357.6,
+      "pnlAbs": -2601.9000000000015,
+      "pnlPct": -6.511342734518704
     },
     {
       "id": "BFF_UCG",
@@ -528,10 +528,10 @@
       "refValue": 13914.0,
       "sector": "Bancario / Factoring",
       "ptf": "UCG",
-      "currentPrice": 1.216,
-      "currentValue": 5472.0,
-      "pnlAbs": -8442.0,
-      "pnlPct": -60.67270375161707
+      "currentPrice": 1.173,
+      "currentValue": 5278.5,
+      "pnlAbs": -8635.5,
+      "pnlPct": -62.06338939197931
     },
     {
       "id": "SPM_UCG",
@@ -541,10 +541,10 @@
       "refValue": 43660.0,
       "sector": "Oil & Gas Services",
       "ptf": "UCG",
-      "currentPrice": 4.4475,
-      "currentValue": 44475.0,
-      "pnlAbs": 815.0,
-      "pnlPct": 1.8666972056802567
+      "currentPrice": 4.688,
+      "currentValue": 46880.0,
+      "pnlAbs": 3220.0,
+      "pnlPct": 7.375171781951442
     },
     {
       "id": "BMPS_UCG",
@@ -554,10 +554,10 @@
       "refValue": 354.56,
       "sector": "Bancario",
       "ptf": "UCG",
-      "currentPrice": 10.738,
-      "currentValue": 343.616,
-      "pnlAbs": -10.944000000000017,
-      "pnlPct": -3.086642599277983
+      "currentPrice": 10.758,
+      "currentValue": 344.256,
+      "pnlAbs": -10.30400000000003,
+      "pnlPct": -2.9061371841155323
     },
     {
       "id": "JUVE_UCG",
@@ -567,10 +567,10 @@
       "refValue": 1042.0,
       "sector": "Sport / Intrattenimento",
       "ptf": "UCG",
-      "currentPrice": 1.3655,
-      "currentValue": 682.75,
-      "pnlAbs": -359.25,
-      "pnlPct": -34.47696737044146
+      "currentPrice": 1.287,
+      "currentValue": 643.5,
+      "pnlAbs": -398.5,
+      "pnlPct": -38.24376199616123
     },
     {
       "id": "AIR_UCG",
@@ -580,10 +580,10 @@
       "refValue": 8220.0,
       "sector": "Aerospazio / Difesa",
       "ptf": "UCG",
-      "currentPrice": 195.14,
-      "currentValue": 7805.599999999999,
-      "pnlAbs": -414.40000000000055,
-      "pnlPct": -5.041362530413632
+      "currentPrice": 193.54,
+      "currentValue": 7741.599999999999,
+      "pnlAbs": -478.40000000000055,
+      "pnlPct": -5.8199513381995205
     },
     {
       "id": "STLA_UCG",
@@ -593,10 +593,10 @@
       "refValue": 10058.0,
       "sector": "Automobile",
       "ptf": "UCG",
-      "currentPrice": 3.5225,
-      "currentValue": 7045.0,
-      "pnlAbs": -3013.0,
-      "pnlPct": -29.95625372837542
+      "currentPrice": 3.4275,
+      "currentValue": 6855.0,
+      "pnlAbs": -3203.0,
+      "pnlPct": -31.84529727580036
     },
     {
       "id": "BRE_UCG",
@@ -606,20 +606,20 @@
       "refValue": 10610.0,
       "sector": "Componenti Automotive",
       "ptf": "UCG",
-      "currentPrice": 9.435,
-      "currentValue": 9435.0,
-      "pnlAbs": -1175.0,
-      "pnlPct": -11.074458058435438
+      "currentPrice": 9.15,
+      "currentValue": 9150.0,
+      "pnlAbs": -1460.0,
+      "pnlPct": -13.760603204524033
     }
   ],
   "summary": {
     "ispRefEquity": 965611.79,
-    "ispCurEquity": 984219.34,
+    "ispCurEquity": 1009404.19,
     "ucgRefEquity": 273211.49,
-    "ucgCurEquity": 254578.42,
+    "ucgCurEquity": 258276.04,
     "totalRefEquity": 1238823.28,
-    "totalCurEquity": 1238797.76,
-    "pnlEquity": -25.52,
+    "totalCurEquity": 1267680.22,
+    "pnlEquity": 28856.94,
     "ispNonEquity": 64571.47,
     "ucgNonEquity": 181934.79,
     "ispCash": 2633.63,
