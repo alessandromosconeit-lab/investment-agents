@@ -126,7 +126,7 @@ Regole:
         max_tokens = config.CLAUDE_MAX_TOKENS,
         messages   = [{"role": "user", "content": prompt}],
     )
-    return message.content[0].text
+    return "".join(b.text for b in message.content if b.type == "text")
 
 
 def main(dry_run: bool = False):
