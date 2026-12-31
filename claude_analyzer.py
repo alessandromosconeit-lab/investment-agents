@@ -6,10 +6,8 @@ Modulo di analisi AI — usa Claude per:
 
 import json
 import logging
-import httpx
 import anthropic
 
-_http_client = httpx.Client(verify=False)
 from datetime import date
 
 import config
@@ -21,7 +19,7 @@ _client  = None   # lazy init
 def _get_client() -> anthropic.Anthropic:
     global _client
     if _client is None:
-        _client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY, http_client=_http_client)
+        _client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY)
     return _client
 
 
