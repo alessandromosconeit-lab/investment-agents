@@ -19,8 +19,8 @@ ETF_MIN_AUM_EUR    = 100_000_000     # 100M EUR — ETF europei
 ETF_MIN_AUM_USD    = 500_000_000     # 500M USD — ETF americani
 
 # ── Claude model ────────────────────────────────────────────
-CLAUDE_MODEL = "claude-sonnet-4-5"
-CLAUDE_MAX_TOKENS  = 8096
+CLAUDE_MODEL = "claude-sonnet-5-6"
+CLAUDE_MAX_TOKENS  = 16000
 
 # ── Criteri di screening ─────────────────────────────────────
 
