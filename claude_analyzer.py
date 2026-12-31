@@ -218,7 +218,9 @@ def generate_report(agent_type: str,
             max_tokens = config.CLAUDE_MAX_TOKENS,
             messages   = [{"role": "user", "content": prompt}],
         )
-        report_text = message.content[0].text
+        report_text = "".join(b.text for b in message.content if b.type == "text")
+        if message.stop_reason == "max_tokens":
+            logger.warning(f"Report {agent_type} troncato: aumenta CLAUDE_MAX_TOKENS")
         logger.info(f"Report {agent_type} generato — "
                     f"{len(report_text)} caratteri")
         return report_text
